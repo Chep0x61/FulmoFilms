@@ -5,7 +5,7 @@ const Hero = () => {
         <div className="mt-16 flex justify-center items-center lg:m-0">
             <YoutubeCustomVideo
                 title="Mathis Lunot's showreel"
-                videoId="Q5Wf14jf2zA&t"
+                videoId="kM1-kJn8eZc"
                 autoplay={true}
                 loop={true}
                 muted={true}
