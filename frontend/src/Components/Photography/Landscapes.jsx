@@ -1,10 +1,9 @@
-import landscapesData from "../../Data/landscapesData";
 import LazyImage from "../LazyImage";
 
-const LandscapesGrid = () => {
+const LandscapesGrid = ({ photos }) => {
     return (
         <>
-            {landscapesData.map((photo) => (
+            {photos.map((photo) => (
                 <LazyImage
                     key={photo.id}
                     src={`/photography/thumbnails/${photo.category}/ML_${photo.id}.jpg`}

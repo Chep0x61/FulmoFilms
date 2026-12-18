@@ -1,10 +1,9 @@
-import othersData from "../../Data/othersData";
 import LazyImage from "../LazyImage";
 
-const OthersGrid = () => {
+const OthersGrid = ({ photos }) => {
     return (
         <>
-            {othersData.map((photo) => (
+            {photos.map((photo) => (
                 <LazyImage
                     key={photo.id}
                     src={`/photography/thumbnails/${photo.category}/ML_${photo.id}.jpg`}

@@ -1,38 +1,6 @@
 const portraitsData = [
     {
         category: 'portraits',
-        id: '8',
-        alt: '',
-        title: '',
-        blurhash: 'C18;Pu0000~qR+~pM{ae',
-        orientation: 'portrait'
-    },
-    {
-        category: 'portraits',
-        id: '9',
-        alt: '',
-        title: '',
-        blurhash: 'L39%*V~q00M{00M{-;of4nxu%Mof',
-        orientation: 'landscape'
-    },
-    {
-        category: 'portraits',
-        id: '10',
-        alt: '',
-        title: '',
-        blurhash: 'L15#R}LN0w~WS:O^-@-h00zm}858',
-        orientation: 'landscape'
-    },
-    {
-        category: 'portraits',
-        id: '11',
-        alt: '',
-        title: '',
-        blurhash: 'LWJHzC%Mxuj[~pt7fRoe4.M{M{t7',
-        orientation: 'landscape'
-    },
-    {
-        category: 'portraits',
         id: '1',
         alt: '',
         title: '',
@@ -60,8 +28,8 @@ const portraitsData = [
         id: '4',
         alt: '',
         title: '',
-        blurhash: 'L69QN,~W0101-oxuOYE1009Z={^+',
-        orientation: 'portrait'
+        blurhash: 'L24.9:~q0000~q-;IUD%4nIU%M-;',
+        orientation: 'landscape'
     },
     {
         category: 'portraits',
@@ -82,6 +50,86 @@ const portraitsData = [
     {
         category: 'portraits',
         id: '7',
+        alt: '',
+        title: '',
+        blurhash: 'L56@m3tlKiMK~pn$t7IBBmic#l9[',
+        orientation: 'landscape'
+    },
+    {
+        category: 'portraits',
+        id: '8',
+        alt: '',
+        title: '',
+        blurhash: 'L56@m3tlKiMK~pn$t7IBBmic#l9[',
+        orientation: 'portrait'
+    },
+    {
+        category: 'portraits',
+        id: '9',
+        alt: '',
+        title: '',
+        blurhash: 'L56@m3tlKiMK~pn$t7IBBmic#l9[',
+        orientation: 'landscape'
+    },
+    {
+        category: 'portraits',
+        id: '10',
+        alt: '',
+        title: '',
+        blurhash: 'L56@m3tlKiMK~pn$t7IBBmic#l9[',
+        orientation: 'landscape'
+    },
+    {
+        category: 'portraits',
+        id: '11',
+        alt: '',
+        title: '',
+        blurhash: 'L56@m3tlKiMK~pn$t7IBBmic#l9[',
+        orientation: 'landscape'
+    },
+    {
+        category: 'portraits',
+        id: '12',
+        alt: '',
+        title: '',
+        blurhash: 'L56@m3tlKiMK~pn$t7IBBmic#l9[',
+        orientation: 'portrait'
+    },
+    {
+        category: 'portraits',
+        id: '13',
+        alt: '',
+        title: '',
+        blurhash: 'L56@m3tlKiMK~pn$t7IBBmic#l9[',
+        orientation: 'landscape'
+    },
+    {
+        category: 'portraits',
+        id: '14',
+        alt: '',
+        title: '',
+        blurhash: 'L56@m3tlKiMK~pn$t7IBBmic#l9[',
+        orientation: 'landscape'
+    },
+    {
+        category: 'portraits',
+        id: '15',
+        alt: '',
+        title: '',
+        blurhash: 'L56@m3tlKiMK~pn$t7IBBmic#l9[',
+        orientation: 'landscape'
+    },
+    {
+        category: 'portraits',
+        id: '16',
+        alt: '',
+        title: '',
+        blurhash: 'L56@m3tlKiMK~pn$t7IBBmic#l9[',
+        orientation: 'landscape'
+    },
+    {
+        category: 'portraits',
+        id: '17',
         alt: '',
         title: '',
         blurhash: 'L56@m3tlKiMK~pn$t7IBBmic#l9[',

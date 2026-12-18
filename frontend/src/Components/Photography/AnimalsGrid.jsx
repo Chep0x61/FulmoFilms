@@ -1,10 +1,9 @@
-import animalsData from "../../Data/animalsData";
 import LazyImage from "../LazyImage";
 
-const AnimalsGrid = () => {
+const AnimalsGrid = ({ photos }) => {
     return (
                     <>
-                        {animalsData.map((photo) => (
+                        {photos.map((photo) => (
                             <LazyImage
                                 key={photo.id}
                                 src={`/photography/thumbnails/${photo.category}/ML_${photo.id}.jpg`}

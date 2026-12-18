@@ -54,6 +54,22 @@ const othersData = [
         title: '',
         blurhash: 'L$Jk+Vt7s,j[~qofj[j[-:WBa~oL',
         orientation: 'landscape'
+    },
+    {
+        category: 'others',
+        id: '8',
+        alt: '',
+        title: '',
+        blurhash: 'L$Jk+Vt7s,j[~qofj[j[-:WBa~oL',
+        orientation: 'landscape'
+    },
+    {
+        category: 'others',
+        id: '9',
+        alt: '',
+        title: '',
+        blurhash: 'L$Jk+Vt7s,j[~qofj[j[-:WBa~oL',
+        orientation: 'portrait'
     }
 ];
 

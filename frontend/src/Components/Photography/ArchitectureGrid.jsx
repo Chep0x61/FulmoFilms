@@ -1,10 +1,9 @@
-import architectureData from "../../Data/architectureData";
 import LazyImage from "../LazyImage";
 
-const ArchitectureGrid = () => {
+const ArchitectureGrid = ({ photos }) => {
     return (
         <>
-            {architectureData.map((photo) => (
+            {photos.map((photo) => (
                 <LazyImage
                     key={photo.id}
                     src={`/photography/thumbnails/${photo.category}/ML_${photo.id}.jpg`}

@@ -33,14 +33,6 @@ const eventsData = [
     },
     {
         category: 'events',
-        id: '5',
-        alt: '',
-        title: '',
-        blurhash: 'L24LzfD4IvRi_4RNS*WCMcWC-;R*',
-        orientation: 'landscape'
-    },
-    {
-        category: 'events',
         id: '6',
         alt: '',
         title: '',

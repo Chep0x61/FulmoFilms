@@ -1,10 +1,9 @@
-import portraitsData from "../../Data/portraitsData";
 import LazyImage from "../LazyImage";
 
-const PortraitsGrid = () => {
+const PortraitsGrid = ({ photos }) => {
     return (
         <>
-            {portraitsData.map((photo) => (
+            {photos.map((photo) => (
                 <LazyImage
                     key={photo.id}
                     src={`/photography/thumbnails/${photo.category}/ML_${photo.id}.jpg`}

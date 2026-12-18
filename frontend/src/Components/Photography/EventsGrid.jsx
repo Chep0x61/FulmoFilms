@@ -1,10 +1,9 @@
-import eventsData from "../../Data/eventsData";
 import LazyImage from "../LazyImage";
 
-const EventsGrid = () => {
+const EventsGrid = ({ photos }) => {
     return (
         <>
-            {eventsData.map((photo) => (
+            {photos.map((photo) => (
                 <LazyImage
                     key={photo.id}
                     src={`/photography/thumbnails/${photo.category}/ML_${photo.id}.jpg`}

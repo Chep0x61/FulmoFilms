@@ -1,17 +1,20 @@
 import YoutubeCustomVideo from "./YoutubeCustomVideo";
+import "./Hero.css";
 
 const Hero = () => {
     return (
-        <div className="mt-16 flex justify-center items-center lg:m-0">
-            <YoutubeCustomVideo
-                title="Mathis Lunot's showreel"
-                videoId="kM1-kJn8eZc"
-                autoplay={true}
-                loop={true}
-                muted={true}
-                title_layout={false}
-                quality="hd1080"
-            />
+        <div className="hero-stage mt-16 lg:mt-0">
+            <div className="hero-video">
+                <YoutubeCustomVideo
+                    title="Mathis Lunot's showreel"
+                    videoId="kM1-kJn8eZc"
+                    autoplay={true}
+                    loop={true}
+                    muted={true}
+                    title_layout={false}
+                    quality="hd1080"
+                />
+            </div>
         </div>
     );
 }

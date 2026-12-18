@@ -1,0 +1,18 @@
+.hero-stage {
+  position: relative;
+  width: 100%;
+  min-height: clamp(31rem, 62vw, 37.5rem);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-video {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
